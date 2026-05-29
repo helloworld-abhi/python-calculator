@@ -1,5 +1,8 @@
+# Python calculator
+
 This is my python calculator project
-feature:
+
+## feature:
 - add
 - Subtract
 - Multiply
